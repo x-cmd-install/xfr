@@ -14,15 +14,15 @@ x install xfr
 
 ## 代码洞察
 
-合计: **44,888** 行代码（覆盖前 5 种语言、共 **70** 个文件）。
+合计: **45,706** 行代码（覆盖前 5 种语言、共 **72** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 42,840 | 2,859 | 4,138 | 52 |
+| Rust | 43,657 | 2,901 | 4,176 | 54 |
 | Sh | 1,101 | 272 | 143 | 12 |
 | Python | 527 | 4 | 39 | 1 |
 | Json | 213 | 0 | 0 | 1 |
-| Toml | 128 | 90 | 48 | 4 |
+| Toml | 129 | 90 | 48 | 4 |
 
 ## 源代码
 
@@ -31,43 +31,43 @@ x install xfr
 
 ## 发布
 
-- **最新版本**: `v0.15.0` (2026-11-11)
-- **最近提交**: 2026-11-24
+- **最新版本**: `v0.15.1` (2026-12-06)
+- **最近提交**: 2026-12-06
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 598 · **Fork**: 22 · **开放 issue**: 50 · **贡献者**: 5
+- **Star**: 599 · **Fork**: 22 · **开放 issue**: 50 · **贡献者**: 5
 
 ## 累计统计
 
-- **发布数**: 42 · **已合并 PR**: 231 · **开放 PR**: 3 · **已关闭 issue**: 49 · **开放 issue**: 1 · **提交数**: 896
+- **发布数**: 43 · **已合并 PR**: 238 · **开放 PR**: 1 · **已关闭 issue**: 49 · **开放 issue**: 1 · **提交数**: 904
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 18 | 3 | 0 | 0 | 22 |
-| last60d | 2026-10-06 | 7 | 104 | 3 | 4 | 0 | 250 |
-| 90d | 2026-09-06 | 7 | 109 | 3 | 4 | 0 | 257 |
-| last180d | 2026-06-08 | 19 | 200 | 3 | 13 | 0 | 423 |
-| 360d | 2025-12-10 | 42 | 231 | 3 | 49 | 1 | 727 |
-| last720d | 2024-12-15 | 42 | 231 | 3 | 49 | 1 | 896 |
+| 30d | 2026-11-06 | 3 | 18 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 8 | 111 | 1 | 4 | 0 | 0 |
+| 90d | 2026-09-07 | 8 | 116 | 1 | 4 | 0 | 0 |
+| last180d | 2026-06-09 | 20 | 207 | 1 | 13 | 0 | 0 |
+| 360d | 2025-12-11 | 43 | 238 | 1 | 49 | 1 | 0 |
+| last720d | 2024-12-16 | 43 | 238 | 1 | 49 | 1 | 904 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [completions.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/completions.tar.gz) | 9.3 KiB | `native/unknown` |
-| [SHA256SUMS](https://github.com/lance0/xfr/releases/download/v0.15.0/SHA256SUMS) | 928 B | `other` |
-| [xfr-aarch64-apple-darwin.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/xfr-aarch64-apple-darwin.tar.gz) | 4.1 MiB | `native/darwin/arm64` |
-| [xfr-aarch64-linux-android.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/xfr-aarch64-linux-android.tar.gz) | 4.2 MiB | `native/linux/arm64` |
-| [xfr-aarch64-unknown-linux-gnu.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/xfr-aarch64-unknown-linux-gnu.tar.gz) | 4.2 MiB | `native/linux/arm64/glibc` |
-| [xfr-aarch64-unknown-linux-musl-minimal.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/xfr-aarch64-unknown-linux-musl-minimal.tar.gz) | 3.4 MiB | `native/linux/arm64/musl` |
-| [xfr-aarch64-unknown-linux-musl.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/xfr-aarch64-unknown-linux-musl.tar.gz) | 4.3 MiB | `native/linux/arm64/musl` |
-| [xfr-armv7-unknown-linux-musleabihf-minimal.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/xfr-armv7-unknown-linux-musleabihf-minimal.tar.gz) | 3.4 MiB | `native/linux/arm/musl` |
-| [xfr-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/xfr-armv7-unknown-linux-musleabihf.tar.gz) | 4.3 MiB | `native/linux/arm/musl` |
-| [xfr-x86_64-unknown-linux-musl.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/xfr-x86_64-unknown-linux-musl.tar.gz) | 4.6 MiB | `native/linux/x64/musl` |
+| [completions.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/completions.tar.gz) | 10.6 KiB | `native/unknown` |
+| [SHA256SUMS](https://github.com/lance0/xfr/releases/download/v0.15.1/SHA256SUMS) | 928 B | `other` |
+| [xfr-aarch64-apple-darwin.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-aarch64-apple-darwin.tar.gz) | 4.1 MiB | `native/darwin/arm64` |
+| [xfr-aarch64-linux-android.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-aarch64-linux-android.tar.gz) | 4.3 MiB | `native/linux/arm64` |
+| [xfr-aarch64-unknown-linux-gnu.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-aarch64-unknown-linux-gnu.tar.gz) | 4.3 MiB | `native/linux/arm64/glibc` |
+| [xfr-aarch64-unknown-linux-musl-minimal.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-aarch64-unknown-linux-musl-minimal.tar.gz) | 3.4 MiB | `native/linux/arm64/musl` |
+| [xfr-aarch64-unknown-linux-musl.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-aarch64-unknown-linux-musl.tar.gz) | 4.3 MiB | `native/linux/arm64/musl` |
+| [xfr-armv7-unknown-linux-musleabihf-minimal.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-armv7-unknown-linux-musleabihf-minimal.tar.gz) | 3.4 MiB | `native/linux/arm/musl` |
+| [xfr-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-armv7-unknown-linux-musleabihf.tar.gz) | 4.4 MiB | `native/linux/arm/musl` |
+| [xfr-x86_64-unknown-linux-musl.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-x86_64-unknown-linux-musl.tar.gz) | 4.6 MiB | `native/linux/x64/musl` |
 
 ## 改进这些数据
 
@@ -78,4 +78,4 @@ xfr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T08:35:04Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:44:51Z._

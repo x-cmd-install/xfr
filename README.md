@@ -14,15 +14,15 @@ x install xfr
 
 ## Code insight
 
-Total: **44,888** lines of code across **70** files in the top 5 languages.
+Total: **45,706** lines of code across **72** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 42,840 | 2,859 | 4,138 | 52 |
+| Rust | 43,657 | 2,901 | 4,176 | 54 |
 | Sh | 1,101 | 272 | 143 | 12 |
 | Python | 527 | 4 | 39 | 1 |
 | Json | 213 | 0 | 0 | 1 |
-| Toml | 128 | 90 | 48 | 4 |
+| Toml | 129 | 90 | 48 | 4 |
 
 ## Source
 
@@ -31,43 +31,43 @@ Total: **44,888** lines of code across **70** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.15.0` (2026-11-11)
-- **Last commit**: 2026-11-24
+- **Latest**: `v0.15.1` (2026-12-06)
+- **Last commit**: 2026-12-06
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 598 · **Forks**: 22 · **Open issues**: 50 · **Contributors**: 5
+- **Stars**: 599 · **Forks**: 22 · **Open issues**: 50 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 231 · **Open PRs**: 3 · **Closed issues**: 49 · **Open issues**: 1 · **Commits**: 896
+- **Releases**: 43 · **Merged PRs**: 238 · **Open PRs**: 1 · **Closed issues**: 49 · **Open issues**: 1 · **Commits**: 904
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 18 | 3 | 0 | 0 | 22 |
-| last60d | 2026-10-06 | 7 | 104 | 3 | 4 | 0 | 250 |
-| 90d | 2026-09-06 | 7 | 109 | 3 | 4 | 0 | 257 |
-| last180d | 2026-06-08 | 19 | 200 | 3 | 13 | 0 | 423 |
-| 360d | 2025-12-10 | 42 | 231 | 3 | 49 | 1 | 727 |
-| last720d | 2024-12-15 | 42 | 231 | 3 | 49 | 1 | 896 |
+| 30d | 2026-11-06 | 3 | 18 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 8 | 111 | 1 | 4 | 0 | 0 |
+| 90d | 2026-09-07 | 8 | 116 | 1 | 4 | 0 | 0 |
+| last180d | 2026-06-09 | 20 | 207 | 1 | 13 | 0 | 0 |
+| 360d | 2025-12-11 | 43 | 238 | 1 | 49 | 1 | 0 |
+| last720d | 2024-12-16 | 43 | 238 | 1 | 49 | 1 | 904 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [completions.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/completions.tar.gz) | 9.3 KiB | `native/unknown` |
-| [SHA256SUMS](https://github.com/lance0/xfr/releases/download/v0.15.0/SHA256SUMS) | 928 B | `other` |
-| [xfr-aarch64-apple-darwin.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/xfr-aarch64-apple-darwin.tar.gz) | 4.1 MiB | `native/darwin/arm64` |
-| [xfr-aarch64-linux-android.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/xfr-aarch64-linux-android.tar.gz) | 4.2 MiB | `native/linux/arm64` |
-| [xfr-aarch64-unknown-linux-gnu.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/xfr-aarch64-unknown-linux-gnu.tar.gz) | 4.2 MiB | `native/linux/arm64/glibc` |
-| [xfr-aarch64-unknown-linux-musl-minimal.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/xfr-aarch64-unknown-linux-musl-minimal.tar.gz) | 3.4 MiB | `native/linux/arm64/musl` |
-| [xfr-aarch64-unknown-linux-musl.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/xfr-aarch64-unknown-linux-musl.tar.gz) | 4.3 MiB | `native/linux/arm64/musl` |
-| [xfr-armv7-unknown-linux-musleabihf-minimal.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/xfr-armv7-unknown-linux-musleabihf-minimal.tar.gz) | 3.4 MiB | `native/linux/arm/musl` |
-| [xfr-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/xfr-armv7-unknown-linux-musleabihf.tar.gz) | 4.3 MiB | `native/linux/arm/musl` |
-| [xfr-x86_64-unknown-linux-musl.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.0/xfr-x86_64-unknown-linux-musl.tar.gz) | 4.6 MiB | `native/linux/x64/musl` |
+| [completions.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/completions.tar.gz) | 10.6 KiB | `native/unknown` |
+| [SHA256SUMS](https://github.com/lance0/xfr/releases/download/v0.15.1/SHA256SUMS) | 928 B | `other` |
+| [xfr-aarch64-apple-darwin.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-aarch64-apple-darwin.tar.gz) | 4.1 MiB | `native/darwin/arm64` |
+| [xfr-aarch64-linux-android.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-aarch64-linux-android.tar.gz) | 4.3 MiB | `native/linux/arm64` |
+| [xfr-aarch64-unknown-linux-gnu.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-aarch64-unknown-linux-gnu.tar.gz) | 4.3 MiB | `native/linux/arm64/glibc` |
+| [xfr-aarch64-unknown-linux-musl-minimal.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-aarch64-unknown-linux-musl-minimal.tar.gz) | 3.4 MiB | `native/linux/arm64/musl` |
+| [xfr-aarch64-unknown-linux-musl.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-aarch64-unknown-linux-musl.tar.gz) | 4.3 MiB | `native/linux/arm64/musl` |
+| [xfr-armv7-unknown-linux-musleabihf-minimal.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-armv7-unknown-linux-musleabihf-minimal.tar.gz) | 3.4 MiB | `native/linux/arm/musl` |
+| [xfr-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-armv7-unknown-linux-musleabihf.tar.gz) | 4.4 MiB | `native/linux/arm/musl` |
+| [xfr-x86_64-unknown-linux-musl.tar.gz](https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-x86_64-unknown-linux-musl.tar.gz) | 4.6 MiB | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -78,4 +78,4 @@ Install metadata for xfr lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:35:03Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:44:50Z._
