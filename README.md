@@ -47,12 +47,12 @@ Total: **45,706** lines of code across **72** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 18 | 0 | 0 | 0 | 13 |
-| last60d | 2026-10-09 | 8 | 113 | 0 | 4 | 0 | 150 |
-| 90d | 2026-09-09 | 8 | 117 | 0 | 4 | 0 | 264 |
-| last180d | 2026-06-11 | 19 | 198 | 0 | 11 | 0 | 403 |
-| 360d | 2025-12-13 | 43 | 240 | 0 | 49 | 1 | 737 |
-| last720d | 2024-12-18 | 43 | 240 | 0 | 49 | 1 | 906 |
+| 30d | 2026-11-09 | 2 | 18 | 0 | 0 | 0 | 13 |
+| last60d | 2026-10-10 | 8 | 113 | 0 | 4 | 0 | 150 |
+| 90d | 2026-09-10 | 8 | 117 | 0 | 4 | 0 | 264 |
+| last180d | 2026-06-12 | 17 | 198 | 0 | 11 | 0 | 403 |
+| 360d | 2025-12-14 | 43 | 240 | 0 | 49 | 1 | 737 |
+| last720d | 2024-12-19 | 43 | 240 | 0 | 49 | 1 | 906 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for xfr lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:21:59Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:11:26Z._
