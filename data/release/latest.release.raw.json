@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 10884,
       "digest": "sha256:48a9c3ac1b3c583138cd4888affe56ba9354f7f13ddd2b56860a20b10a96be44",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-06T04:00:51Z",
       "updated_at": "2026-12-06T04:00:51Z",
       "browser_download_url": "https://github.com/lance0/xfr/releases/download/v0.15.1/completions.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 928,
       "digest": "sha256:c8688aec670d945a68edfe4aaa39c6a98cb70fdedf7ebbcd6ce849a2df120a8c",
-      "download_count": 8,
+      "download_count": 11,
       "created_at": "2026-12-06T04:00:51Z",
       "updated_at": "2026-12-06T04:00:51Z",
       "browser_download_url": "https://github.com/lance0/xfr/releases/download/v0.15.1/SHA256SUMS"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4309738,
       "digest": "sha256:c1526f2261610247d35efb903c718d9b31dde8ecf6c5b899e54cd34a07f2e462",
-      "download_count": 46,
+      "download_count": 50,
       "created_at": "2026-12-06T04:00:51Z",
       "updated_at": "2026-12-06T04:00:51Z",
       "browser_download_url": "https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-aarch64-apple-darwin.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4459399,
       "digest": "sha256:08aba0cc247665a8bc0972b5ef1814b0259ae65b01a7cfdef0def66401a56acd",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-06T04:00:51Z",
       "updated_at": "2026-12-06T04:00:51Z",
       "browser_download_url": "https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-aarch64-linux-android.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4497716,
       "digest": "sha256:b1905a9d71e2a0f98eb6ce3553a4125397e3c65214eda5b228bbe0c4cba4dcb9",
-      "download_count": 3,
+      "download_count": 7,
       "created_at": "2026-12-06T04:00:51Z",
       "updated_at": "2026-12-06T04:00:51Z",
       "browser_download_url": "https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-aarch64-unknown-linux-gnu.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3583667,
       "digest": "sha256:2005a61adb71e7e8e881b7272ac6ac1d483554a495185fb091e795542531f443",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-06T04:00:51Z",
       "updated_at": "2026-12-06T04:00:51Z",
       "browser_download_url": "https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-aarch64-unknown-linux-musl-minimal.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 4513366,
       "digest": "sha256:f10e02d97c452fa52954ad8cec419ff171a963710feaf33b4d128ecbc59d46f2",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-06T04:00:51Z",
       "updated_at": "2026-12-06T04:00:51Z",
       "browser_download_url": "https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-aarch64-unknown-linux-musl.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 3598760,
       "digest": "sha256:41c099bec903765dbfe0ab49ce5135e832ec8793c018bac7394b14768b6447e9",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-06T04:00:51Z",
       "updated_at": "2026-12-06T04:00:51Z",
       "browser_download_url": "https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-armv7-unknown-linux-musleabihf-minimal.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 4593950,
       "digest": "sha256:4cce300a06414c334f2dce12983fc745a7dd7d36ff61bc8939716b111531be4c",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-06T04:00:51Z",
       "updated_at": "2026-12-06T04:00:51Z",
       "browser_download_url": "https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-armv7-unknown-linux-musleabihf.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 4840655,
       "digest": "sha256:1b860d79171ef819b39cc642ab25cb54c8f75737f740e86187fa4d2d16457c64",
-      "download_count": 279,
+      "download_count": 320,
       "created_at": "2026-12-06T04:00:51Z",
       "updated_at": "2026-12-06T04:00:51Z",
       "browser_download_url": "https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-x86_64-unknown-linux-musl.tar.gz"
