@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 4840655,
       "digest": "sha256:1b860d79171ef819b39cc642ab25cb54c8f75737f740e86187fa4d2d16457c64",
-      "download_count": 563,
+      "download_count": 588,
       "created_at": "2026-12-06T04:00:51Z",
       "updated_at": "2026-12-06T04:00:51Z",
       "browser_download_url": "https://github.com/lance0/xfr/releases/download/v0.15.1/xfr-x86_64-unknown-linux-musl.tar.gz"
