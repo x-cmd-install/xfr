@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4948911,
       "digest": "sha256:f307bef974b4de5ff526610a5843e049923bdceca4db1e06a7b0f32f9a985c09",
-      "download_count": 36,
+      "download_count": 42,
       "created_at": "2026-12-22T15:47:55Z",
       "updated_at": "2026-12-22T15:47:56Z",
       "browser_download_url": "https://github.com/lance0/xfr/releases/download/v0.16.0/xfr-aarch64-apple-darwin.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 5123611,
       "digest": "sha256:86475b58b7368765c6a114428942ed8aa5dba865688030995b2628f2b0a05df2",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-22T15:47:55Z",
       "updated_at": "2026-12-22T15:47:56Z",
       "browser_download_url": "https://github.com/lance0/xfr/releases/download/v0.16.0/xfr-aarch64-unknown-linux-gnu.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 5141616,
       "digest": "sha256:429be6f7d41358cf0d2bcd31ac335ac75912a402608c1da011eba6eef3d82e8c",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-22T15:47:55Z",
       "updated_at": "2026-12-22T15:47:56Z",
       "browser_download_url": "https://github.com/lance0/xfr/releases/download/v0.16.0/xfr-aarch64-unknown-linux-musl.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 5534161,
       "digest": "sha256:3504f67d1ef82fdb0d372dd4c5dbea9bc53e41fc490ee46a76ecf8971ce09e3f",
-      "download_count": 221,
+      "download_count": 279,
       "created_at": "2026-12-22T15:47:56Z",
       "updated_at": "2026-12-22T15:47:57Z",
       "browser_download_url": "https://github.com/lance0/xfr/releases/download/v0.16.0/xfr-x86_64-unknown-linux-musl.tar.gz"
@@ -402,11 +402,11 @@
   "body": "## What's Changed\n* test: skip the cancel-latency bound on Windows CI by @lance0 in https://github.com/lance0/xfr/pull/332\n* build(deps): bump taiki-e/install-action from 2.90.10 to 2.90.12 in the github-actions group by @dependabot[bot] in https://github.com/lance0/xfr/pull/333\n* fix(deps): update serde_json to 1.0.157 by @lance0 in https://github.com/lance0/xfr/pull/334\n* build(deps): bump taiki-e/install-action from 2.90.12 to 2.90.18 in the github-actions group by @dependabot[bot] in https://github.com/lance0/xfr/pull/335\n* fix: whole-second durations, diff rounding, QUIC refusal message and TUI current rate by @lance0 in https://github.com/lance0/xfr/pull/338\n* feat(quic): post-quantum key exchange, replacing ring with aws-lc-rs by @lance0 in https://github.com/lance0/xfr/pull/339\n\n\n**Full Changelog**: https://github.com/lance0/xfr/compare/v0.15.1...v0.16.0",
   "reactions": {
     "url": "https://api.github.com/repos/lance0/xfr/releases/493105578/reactions",
-    "total_count": 1,
+    "total_count": 2,
     "+1": 1,
     "-1": 0,
     "laugh": 0,
-    "hooray": 0,
+    "hooray": 1,
     "confused": 0,
     "heart": 0,
     "rocket": 0,
