@@ -1,3 +1,28 @@
+- repo: pkgsrc_current
+  srcname: net/xfr
+  binname: xfr
+  visiblename: net/xfr
+  version: 0.15.1
+  origversion: null
+  status: outdated
+  summary: Modern network bandwidth testing with TUI
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - net
+- repo: vaur
+  srcname: xfr-bin
+  binname: xfr-bin
+  visiblename: xfr-bin
+  version: 0.16.0
+  origversion: 0.16.0-1
+  status: newest
+  summary: A modern iperf3 alternative with a live TUI, multi-client server, and QUIC support
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - Apache-2.0
+    - MIT
 - repo: alt_p11
   srcname: xfr
   binnames:
@@ -34,8 +59,8 @@
   srcname: xfr-bin
   binname: xfr-bin
   visiblename: xfr-bin
-  version: 0.15.1
-  origversion: 0.15.1-1
+  version: 0.16.0
+  origversion: 0.16.0-1
   status: newest
   summary: A modern iperf3 alternative with a live TUI, multi-client server, and QUIC support
   maintainers:
@@ -46,7 +71,7 @@
 - repo: homebrew
   srcname: xfr
   visiblename: xfr
-  version: 0.15.1
+  version: 0.16.0
   origversion: null
   status: newest
   summary: Modern network bandwidth testing with TUI
@@ -73,7 +98,7 @@
 - repo: nix_stable_26_11
   srcname: xfr
   visiblename: xfr
-  version: 0.15.0
+  version: 0.15.1
   origversion: null
   status: outdated
   summary: Modern iperf3 alternative with a live TUI, multi-client server, and QUIC support.
@@ -86,7 +111,7 @@
 - repo: nix_unstable
   srcname: xfr
   visiblename: xfr
-  version: 0.15.0
+  version: 0.15.1
   origversion: null
   status: outdated
   summary: Modern iperf3 alternative with a live TUI, multi-client server, and QUIC support.
@@ -105,7 +130,7 @@
     - xfr-debugsource
   visiblename: xfr
   version: 0.15.0
-  origversion: 0.15.0-1.1
+  origversion: 0.15.0-1.2
   status: outdated
   summary: Network bandwidth testing tool with TUI
   licenses:
@@ -131,18 +156,6 @@
   version: 0.10.1
   origversion: null
   status: outdated
-  summary: Modern network bandwidth testing with TUI
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - net
-- repo: pkgsrc_current
-  srcname: net/xfr
-  binname: xfr
-  visiblename: net/xfr
-  version: 0.15.1
-  origversion: null
-  status: newest
   summary: Modern network bandwidth testing with TUI
   maintainers:
     - pkgsrc-users@netbsd.org
