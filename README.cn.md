@@ -47,12 +47,12 @@ x install xfr
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 13 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 6 | 39 | 2 | 1 | 0 | 0 |
-| 90d | 2026-09-30 | 9 | 118 | 2 | 4 | 0 | 0 |
-| last180d | 2026-07-02 | 16 | 182 | 2 | 10 | 0 | 0 |
-| 360d | 2026-01-03 | 44 | 245 | 2 | 49 | 1 | 0 |
-| last720d | 2025-01-08 | 44 | 245 | 2 | 49 | 1 | 912 |
+| 30d | 2026-11-30 | 2 | 13 | 2 | 0 | 0 | 16 |
+| last60d | 2026-10-31 | 5 | 35 | 2 | 1 | 0 | 38 |
+| 90d | 2026-10-01 | 9 | 118 | 2 | 4 | 0 | 266 |
+| last180d | 2026-07-03 | 16 | 182 | 2 | 10 | 0 | 361 |
+| 360d | 2026-01-04 | 44 | 245 | 2 | 49 | 1 | 743 |
+| last720d | 2025-01-09 | 44 | 245 | 2 | 49 | 1 | 912 |
 
 ## Release 资产
 
@@ -69,6 +69,16 @@ x install xfr
 | [xfr-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/lance0/xfr/releases/download/v0.16.0/xfr-armv7-unknown-linux-musleabihf.tar.gz) | 4.7 MiB | `native/linux/arm/musl` |
 | [xfr-x86_64-unknown-linux-musl.tar.gz](https://github.com/lance0/xfr/releases/download/v0.16.0/xfr-x86_64-unknown-linux-musl.tar.gz) | 5.3 MiB | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/xfr) 上共有 **13** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.16.0` | ✅ latest |
+| Nix unstable | `0.15.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.15.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 xfr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `xfr` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -78,4 +88,4 @@ xfr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T08:11:45Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:25:47Z._

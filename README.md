@@ -47,12 +47,12 @@ Total: **46,016** lines of code across **72** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 13 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 6 | 39 | 2 | 1 | 0 | 0 |
-| 90d | 2026-09-30 | 9 | 118 | 2 | 4 | 0 | 0 |
-| last180d | 2026-07-02 | 16 | 182 | 2 | 10 | 0 | 0 |
-| 360d | 2026-01-03 | 44 | 245 | 2 | 49 | 1 | 0 |
-| last720d | 2025-01-08 | 44 | 245 | 2 | 49 | 1 | 912 |
+| 30d | 2026-11-30 | 2 | 13 | 2 | 0 | 0 | 16 |
+| last60d | 2026-10-31 | 5 | 35 | 2 | 1 | 0 | 38 |
+| 90d | 2026-10-01 | 9 | 118 | 2 | 4 | 0 | 266 |
+| last180d | 2026-07-03 | 16 | 182 | 2 | 10 | 0 | 361 |
+| 360d | 2026-01-04 | 44 | 245 | 2 | 49 | 1 | 743 |
+| last720d | 2025-01-09 | 44 | 245 | 2 | 49 | 1 | 912 |
 
 ## Release assets
 
@@ -69,6 +69,16 @@ Total: **46,016** lines of code across **72** files in the top 5 languages.
 | [xfr-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/lance0/xfr/releases/download/v0.16.0/xfr-armv7-unknown-linux-musleabihf.tar.gz) | 4.7 MiB | `native/linux/arm/musl` |
 | [xfr-x86_64-unknown-linux-musl.tar.gz](https://github.com/lance0/xfr/releases/download/v0.16.0/xfr-x86_64-unknown-linux-musl.tar.gz) | 5.3 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **13** distros on [repology.org](https://repology.org/project/xfr). **3** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.16.0` | ✅ latest |
+| Nix unstable | `0.15.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.15.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for xfr lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `xfr` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -78,4 +88,4 @@ Install metadata for xfr lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:11:44Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:25:46Z._
