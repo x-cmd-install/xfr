@@ -37,22 +37,22 @@ Total: **46,016** lines of code across **72** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 604 · **Forks**: 23 · **Open issues**: 50 · **Contributors**: 5
+- **Stars**: 604 · **Forks**: 24 · **Open issues**: 51 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 245 · **Open PRs**: 2 · **Closed issues**: 49 · **Open issues**: 1 · **Commits**: 912
+- **Releases**: 44 · **Merged PRs**: 245 · **Open PRs**: 2 · **Closed issues**: 49 · **Open issues**: 2 · **Commits**: 912
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 13 | 2 | 0 | 0 | 16 |
-| last60d | 2026-11-01 | 4 | 34 | 2 | 1 | 0 | 38 |
-| 90d | 2026-10-02 | 9 | 118 | 2 | 4 | 0 | 266 |
-| last180d | 2026-07-04 | 16 | 182 | 2 | 10 | 0 | 361 |
-| 360d | 2026-01-05 | 44 | 245 | 2 | 49 | 1 | 743 |
-| last720d | 2025-01-10 | 44 | 245 | 2 | 49 | 1 | 912 |
+| 30d | 2026-12-02 | 2 | 13 | 2 | 0 | 1 | 16 |
+| last60d | 2026-11-02 | 4 | 34 | 2 | 1 | 1 | 38 |
+| 90d | 2026-10-03 | 9 | 118 | 2 | 4 | 1 | 266 |
+| last180d | 2026-07-05 | 16 | 182 | 2 | 10 | 1 | 361 |
+| 360d | 2026-01-06 | 44 | 245 | 2 | 49 | 2 | 743 |
+| last720d | 2025-01-11 | 44 | 245 | 2 | 49 | 2 | 912 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for xfr lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:27:31Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:41:52Z._
